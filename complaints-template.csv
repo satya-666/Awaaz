@@ -1,0 +1,9 @@
+id,text,language,category,priority,building,floor,room,source,duplicate_group
+1,"Hostel B ke third floor par paani nahi aa raha, kal se problem hai",hinglish,water_plumbing,high,Hostel B,3,,seed,dup-water-b3-001
+2,"third floor hostel B me subah se paani band hai, please jaldi dekho",hinglish,water_plumbing,high,Hostel B,3,,seed,dup-water-b3-001
+3,"wifi ni chal rha library me, exam kal hai",hinglish,internet_wifi,urgent,Library,,,seed,
+4,"mess me aaj khana bilkul thanda tha aur roti kachchi thi",hinglish,mess_food,medium,Mess,,,seed,
+5,"Room 214 ka fan band ho gaya hai, bahut garmi hai",hinglish,electricity,medium,Hostel A,,214,seed,
+6,"corridor me kachra pada hai do din se, safai nahi hui",hindi,cleanliness,low,Hostel C,2,,seed,
+7,"my admit card has wrong name spelling, exam is tomorrow",english,academics_admin,urgent,Admin Block,,,seed,
+8,"main gate ke paas street light band hai, raat ko andhera rehta hai",hinglish,safety_security,high,Main Gate,,,seed,
