@@ -1,7 +1,10 @@
-"""Multilingual duplicate detection using sentence-transformers + cosine similarity.
+"""Multilingual duplicate detection using ONNX embeddings + cosine similarity.
 
-Uses `paraphrase-multilingual-MiniLM-L12-v2` locally (zero API cost).
-Embeddings are L2-normalized so cosine similarity equals the dot product.
+Uses `paraphrase-multilingual-MiniLM-L12-v2` locally via fastembed
+(ONNX runtime, zero API cost). The ONNX build avoids pulling in PyTorch,
+which OOM-killed the 512MB Render free instance when combined with
+faster-whisper. Embeddings are L2-normalized so cosine similarity
+equals the dot product.
 """
 
 from __future__ import annotations
@@ -41,13 +44,16 @@ def get_embedding_model_name() -> str:
 
 
 def get_model(model_name: str | None = None):
-    """Lazy-load and cache the SentenceTransformer embedding model."""
+    """Lazy-load and cache the fastembed (ONNX) embedding model."""
     global _model, _loaded_model_name
     name = model_name or get_embedding_model_name()
     if _model is None or _loaded_model_name != name:
-        from sentence_transformers import SentenceTransformer
+        from fastembed import TextEmbedding
 
-        _model = SentenceTransformer(name)
+        # fastembed model ids are namespaced, e.g.
+        # "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2".
+        fastembed_name = name if "/" in name else f"sentence-transformers/{name}"
+        _model = TextEmbedding(model_name=fastembed_name)
         _loaded_model_name = name
     return _model
 
@@ -55,8 +61,10 @@ def get_model(model_name: str | None = None):
 def embed_texts(texts: list[str], model_name: str | None = None) -> np.ndarray:
     """Return L2-normalized float32 embeddings of shape (len(texts), dim)."""
     model = get_model(model_name=model_name)
-    vectors = model.encode(texts, normalize_embeddings=True, convert_to_numpy=True)
-    return np.asarray(vectors, dtype=np.float32)
+    vectors = np.asarray(list(model.embed(texts)), dtype=np.float32)
+    norms = np.linalg.norm(vectors, axis=1, keepdims=True)
+    norms[norms == 0.0] = 1.0
+    return vectors / norms
 
 
 def embed_text(text: str, model_name: str | None = None) -> list[float]:
