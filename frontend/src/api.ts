@@ -12,7 +12,7 @@ const API_BASE = (import.meta.env.VITE_API_BASE_URL || "http://localhost:8000").
 );
 
 const SLOW_THRESHOLD_MS = 3500;
-const REQUEST_TIMEOUT_MS = 65000;
+const REQUEST_TIMEOUT_MS = 180000; // Render free cold start + first Whisper load can take ~90s
 
 export class ApiError extends Error {
   status: number;
