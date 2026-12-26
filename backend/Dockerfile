@@ -17,6 +17,12 @@ COPY data/complaints.csv ./data/complaints.csv
 COPY ml/train_classifier.py ./ml/train_classifier.py
 RUN mkdir -p ml/models && python ml/train_classifier.py
 
+# Pre-download the Whisper tiny model into the image so the first voice
+# request after a cold start does not spend ~60-90s fetching it from
+# Hugging Face (measured 2026-12-26: frontend timed out at 65s while
+# transcription eventually returned 200 after ~90s).
+RUN python -c "from faster_whisper import WhisperModel; WhisperModel('tiny', device='cpu', compute_type='int8')"
+
 ENV PYTHONPATH=/app/backend
 ENV WHISPER_MODEL_SIZE=tiny
 ENV CLARIFICATION_THRESHOLD=0.17
