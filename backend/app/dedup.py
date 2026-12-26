@@ -1,0 +1,112 @@
+"""Multilingual duplicate detection using sentence-transformers + cosine similarity.
+
+Uses `paraphrase-multilingual-MiniLM-L12-v2` locally (zero API cost).
+Embeddings are L2-normalized so cosine similarity equals the dot product.
+"""
+
+from __future__ import annotations
+
+import os
+from dataclasses import dataclass
+from typing import Sequence
+
+import numpy as np
+
+from app.extract import Location
+
+DEFAULT_MODEL_NAME = "paraphrase-multilingual-MiniLM-L12-v2"
+DEFAULT_THRESHOLD = 0.80  # Placeholder until tuned by ml/eval/eval_dedup.py
+
+_model = None
+_loaded_model_name: str | None = None
+
+
+@dataclass(frozen=True)
+class DuplicateCandidate:
+    ticket_id: str | int
+    embedding: Sequence[float]
+    building: str | None = None
+    floor: str | None = None
+    room: str | None = None
+
+
+@dataclass(frozen=True)
+class DuplicateMatch:
+    ticket_id: str | int
+    score: float
+
+
+def get_embedding_model_name() -> str:
+    return os.getenv("EMBEDDING_MODEL_NAME", DEFAULT_MODEL_NAME).strip() or DEFAULT_MODEL_NAME
+
+
+def get_model(model_name: str | None = None):
+    """Lazy-load and cache the SentenceTransformer embedding model."""
+    global _model, _loaded_model_name
+    name = model_name or get_embedding_model_name()
+    if _model is None or _loaded_model_name != name:
+        from sentence_transformers import SentenceTransformer
+
+        _model = SentenceTransformer(name)
+        _loaded_model_name = name
+    return _model
+
+
+def embed_texts(texts: list[str], model_name: str | None = None) -> np.ndarray:
+    """Return L2-normalized float32 embeddings of shape (len(texts), dim)."""
+    model = get_model(model_name=model_name)
+    vectors = model.encode(texts, normalize_embeddings=True, convert_to_numpy=True)
+    return np.asarray(vectors, dtype=np.float32)
+
+
+def embed_text(text: str, model_name: str | None = None) -> list[float]:
+    """Embed a single text string and return it as a JSON-serializable float list."""
+    return embed_texts([text], model_name=model_name)[0].tolist()
+
+
+def cosine_similarity(vec_a: Sequence[float], vec_b: Sequence[float]) -> float:
+    """Compute cosine similarity between two 1D vectors."""
+    a = np.asarray(vec_a, dtype=np.float32)
+    b = np.asarray(vec_b, dtype=np.float32)
+    denom = float(np.linalg.norm(a) * np.linalg.norm(b))
+    if denom == 0.0:
+        return 0.0
+    return float(np.dot(a, b) / denom)
+
+
+def locations_conflict(loc_a: Location, loc_b: Location) -> bool:
+    """Return True if two locations explicitly specify DIFFERENT building, floor, or room.
+
+    Missing fields (None / empty) are treated as unknown, NOT a conflict.
+    This prevents false merges like Hostel B floor 3 vs Hostel D floor 1.
+    """
+    for field_a, field_b in (
+        (loc_a.building, loc_b.building),
+        (loc_a.floor, loc_b.floor),
+        (loc_a.room, loc_b.room),
+    ):
+        a = (field_a or "").strip().lower()
+        b = (field_b or "").strip().lower()
+        if a and b and a != b:
+            return True
+    return False
+
+
+def find_duplicate(
+    embedding: Sequence[float],
+    candidates: Sequence[DuplicateCandidate],
+    threshold: float = DEFAULT_THRESHOLD,
+    location: Location | None = None,
+    require_location_compat: bool = True,
+) -> DuplicateMatch | None:
+    """Return the highest-scoring open-ticket duplicate above threshold, or None."""
+    best: DuplicateMatch | None = None
+    for cand in candidates:
+        if require_location_compat and location is not None:
+            cand_loc = Location(building=cand.building, floor=cand.floor, room=cand.room)
+            if locations_conflict(location, cand_loc):
+                continue
+        score = cosine_similarity(embedding, cand.embedding)
+        if score >= threshold and (best is None or score > best.score):
+            best = DuplicateMatch(ticket_id=cand.ticket_id, score=round(score, 4))
+    return best
