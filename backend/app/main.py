@@ -54,8 +54,9 @@ async def lifespan(_app: FastAPI):
 app = FastAPI(title="Awaaz API", version="0.1.0", lifespan=lifespan)
 
 # Allow the Vite frontend (and any origin configured via ALLOWED_ORIGINS) to call the API.
+# Trailing slashes are stripped because browsers never send trailing slashes in Origin.
 _allowed_origins = [
-    origin.strip()
+    origin.strip().rstrip("/")
     for origin in os.getenv(
         "ALLOWED_ORIGINS", "http://localhost:5173,http://127.0.0.1:5173"
     ).split(",")
