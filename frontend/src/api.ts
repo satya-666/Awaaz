@@ -11,6 +11,11 @@ const API_BASE = (import.meta.env.VITE_API_BASE_URL || "http://localhost:8000").
   ""
 );
 
+// Wake the free-tier backend as soon as the app loads, so it is warm by
+// the time the user finishes recording (Render free spins down when idle;
+// cold start measured up to ~4 minutes on 2026-12-26).
+fetch(`${API_BASE}/health`).catch(() => {});
+
 const SLOW_THRESHOLD_MS = 3500;
 const REQUEST_TIMEOUT_MS = 180000; // Render free cold start + first Whisper load can take ~90s
 
@@ -25,7 +30,8 @@ export class ApiError extends Error {
 async function requestJson<T>(
   path: string,
   options: RequestInit,
-  onSlow?: (slow: boolean) => void
+  onSlow?: (slow: boolean) => void,
+  attempt = 0
 ): Promise<T> {
   const controller = new AbortController();
   const slowTimer = window.setTimeout(() => onSlow?.(true), SLOW_THRESHOLD_MS);
@@ -54,7 +60,14 @@ async function requestJson<T>(
     }
     return payload as T;
   } catch (err) {
-    if (err instanceof ApiError) throw err;
+    // One automatic retry on timeout/network failure: the first attempt
+    // usually just woke the sleeping free-tier backend, so the retry
+    // lands on a warm instance. Ticket resubmission is safe because
+    // duplicate detection merges identical complaints.
+    if (attempt < 1 && !(err instanceof ApiError && err.status > 0)) {
+      return requestJson<T>(path, options, onSlow, attempt + 1);
+    }
+    if (err instanceof ApiError) throw err;    
     if (err instanceof DOMException && err.name === "AbortError") {
       throw new ApiError("Request timed out while waiting for the backend.", 0);
     }
