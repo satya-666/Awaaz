@@ -6,13 +6,19 @@ WORKDIR /app
 COPY backend/requirements.txt ./backend/requirements.txt
 RUN pip install --no-cache-dir -r backend/requirements.txt
 
-# Copy backend code, gazetteer, and trained baseline models (if present in build context).
+# Copy backend code and gazetteer.
 COPY backend/app ./backend/app
 COPY data/gazetteer.json ./data/gazetteer.json
-COPY ml/models ./ml/models
+
+# Trained classifier files (ml/models/*.joblib) are gitignored, so a fresh
+# clone / Render / Oracle build would have no models. Train them at image
+# build time from the committed seed dataset instead (takes seconds).
+COPY data/complaints.csv ./data/complaints.csv
+COPY ml/train_classifier.py ./ml/train_classifier.py
+RUN mkdir -p ml/models && python ml/train_classifier.py
 
 ENV PYTHONPATH=/app/backend
-ENV WHISPER_MODEL_SIZE=base
+ENV WHISPER_MODEL_SIZE=tiny
 ENV CLARIFICATION_THRESHOLD=0.17
 ENV PORT=8000
 
