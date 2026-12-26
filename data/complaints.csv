@@ -1,0 +1,301 @@
+id,text,language,category,priority,building,floor,room,source,duplicate_group
+1,"Hostel B ke third floor par paani nahi aa raha, kal raat se poora floor pareshan hai",hinglish,water_plumbing,urgent,Hostel B,3,,seed,dup-water-b3-001
+2,"No water supply on the 3rd floor of Hostel B since last night, taps are completely dry",english,water_plumbing,urgent,Hostel B,3,,seed,dup-water-b3-001
+3,"हॉस्टल A के दूसरे फ्लोर वाले वॉशरूम में नल से पानी लगातार बह रहा है, बंद नहीं हो रहा",hindi,water_plumbing,high,Hostel A,2,,seed,dup-water-a2-002
+4,"Hostel A 2nd floor washroom me tap broken hai, paani waste ho raha hai jaldi plumber bhejo",hinglish,water_plumbing,high,Hostel A,2,,seed,dup-water-a2-002
+5,Hostel C first floor ka water cooler bahut ganda aur garam paani de raha hai,hinglish,water_plumbing,medium,Hostel C,1,,seed,dup-water-c1-003
+6,हॉस्टल C के फर्स्ट फ्लोर पर वॉटर कूलर का पानी ठंडा नहीं है और मिट्टी जैसा स्वाद है,hindi,water_plumbing,medium,Hostel C,1,,seed,dup-water-c1-003
+7,"Washroom drain is completely choked on Hostel D fourth floor, water is flooding outside",english,water_plumbing,high,Hostel D,4,,seed,dup-water-d4-004
+8,"Hostel D 4th floor washroom ki naali jaam hai, paani corridor tak bhar gaya",hinglish,water_plumbing,high,Hostel D,4,,seed,dup-water-d4-004
+9,Academic Block 2nd floor gents washroom me flush kaam nahi kar raha,hinglish,water_plumbing,medium,Academic Block,2,,seed,dup-water-acad2-005
+10,Flush button in the Academic Block second floor washroom is jammed since morning,english,water_plumbing,medium,Academic Block,2,,seed,dup-water-acad2-005
+11,"Hostel B ground aur first floor ka geyser subah se band hai, thanda paani aa raha",hinglish,water_plumbing,high,Hostel B,1,,seed,dup-water-b1-006
+12,"हॉस्टल B फर्स्ट फ्लोर के गीजर में पानी गर्म नहीं हो रहा है, सर्दी में दिक्कत है",hindi,water_plumbing,high,Hostel B,1,,seed,dup-water-b1-006
+13,"Hostel A 2nd floor par poori light chali gayi hai, 3 ghante se bijli nahi hai",hinglish,electricity,urgent,Hostel A,2,,seed,dup-elec-a2-007
+14,"हॉस्टल A के दूसरे फ्लोर में बिजली पूरी तरह बंद है, अंधेरा हो गया है",hindi,electricity,urgent,Hostel A,2,,seed,dup-elec-a2-007
+15,"Room 214 Hostel B ka ceiling fan band ho gaya hai, bahut garmi lag rahi",hinglish,electricity,medium,Hostel B,2,214,seed,dup-elec-b214-008
+16,The ceiling fan in Hostel B room 214 stopped working yesterday,english,electricity,medium,Hostel B,2,214,seed,dup-elec-b214-008
+17,Power socket in Lab 1 back row is sparking whenever laptops are plugged in,english,electricity,urgent,Lab 1,1,Lab 1,seed,dup-elec-lab1-009
+18,"Lab 1 piche wali row ke board se spark nikal raha hai, short circuit ka dar hai",hinglish,electricity,urgent,Lab 1,1,Lab 1,seed,dup-elec-lab1-009
+19,Hostel C third floor corridor ki saari tubelights band padi hain,hinglish,electricity,high,Hostel C,3,,seed,dup-elec-c3-010
+20,"हॉस्टल C तीसरे फ्लोर के कॉरिडोर में एक भी लाइट नहीं जल रही, रात में बहुत अंधेरा है",hindi,electricity,high,Hostel C,3,,seed,dup-elec-c3-010
+21,AC unit in Academic Block room 302 tripped the MCB and wont turn back on,english,electricity,high,Academic Block,3,302,seed,dup-elec-acad302-011
+22,"Academic Block 302 ka AC baar baar MCB gira raha hai, class me garmi hai",hinglish,electricity,high,Academic Block,3,302,seed,dup-elec-acad302-011
+23,"Hostel D 1st floor ki lift stuck ho gayi hai, open nahi ho rahi",hinglish,electricity,high,Hostel D,1,,seed,dup-elec-d1-012
+24,Elevator on Hostel D first floor stopped responding and doors are jammed,english,electricity,high,Hostel D,1,,seed,dup-elec-d1-012
+25,"wifi ni chal rha library me, kal exam hai aur notes download nahi ho rahe",hinglish,internet_wifi,urgent,Library,,,seed,dup-wifi-lib-013
+26,"Library Wi-Fi has no internet access right now, exam is tomorrow please fix urgently",english,internet_wifi,urgent,Library,,,seed,dup-wifi-lib-013
+27,"Hostel C 4th floor par router red light dikha raha hai, subah se net band",hinglish,internet_wifi,high,Hostel C,4,,seed,dup-wifi-c4-014
+28,"हॉस्टल C चौथे फ्लोर का वाईफाई राउटर सुबह से बंद है, कोई इंटरनेट नहीं चल रहा",hindi,internet_wifi,high,Hostel C,4,,seed,dup-wifi-c4-014
+29,LAN port in Hostel A room 310 shows cable unplugged even after trying two cables,english,internet_wifi,medium,Hostel A,3,310,seed,dup-wifi-a310-015
+30,Hostel A room 310 me ethernet port kaam nahi kar raha hai kal raat se,hinglish,internet_wifi,medium,Hostel A,3,310,seed,dup-wifi-a310-015
+31,"Lab 2 me poora network down hai, coding assessment submit nahi ho raha",hinglish,internet_wifi,urgent,Lab 2,2,Lab 2,seed,dup-wifi-lab2-016
+32,Internet completely disconnected in Lab 2 during our graded online test,english,internet_wifi,urgent,Lab 2,2,Lab 2,seed,dup-wifi-lab2-016
+33,Hostel B second floor pe wifi login portal baar baar logout kar raha hai,hinglish,internet_wifi,medium,Hostel B,2,,seed,dup-wifi-b2-017
+34,Captive portal keeps dropping sessions every five minutes on Hostel B 2nd floor,english,internet_wifi,medium,Hostel B,2,,seed,dup-wifi-b2-017
+35,"अकादमिक ब्लॉक पहले फ्लोर पर वाईफाई की स्पीड बहुत धीमी है, पेज भी नहीं खुल रहा",hindi,internet_wifi,medium,Academic Block,1,,seed,dup-wifi-acad1-018
+36,"Academic Block 1st floor wifi speed 0.5 Mbps aa rahi hai, PDF load nahi hoti",hinglish,internet_wifi,medium,Academic Block,1,,seed,dup-wifi-acad1-018
+37,mess me aaj lunch me roti bilkul kachchi thi aur dal thandi thi,hinglish,mess_food,medium,Mess,,,seed,dup-mess-lunch-019
+38,आज मेस के लंच में रोटी कच्ची और दाल बिल्कुल ठंडी परोसी गई,hindi,mess_food,medium,Mess,,,seed,dup-mess-lunch-019
+39,"aaj mess ke rice me keeda nikla tha, bahut log ne dekha",hinglish,mess_food,urgent,Mess,,,seed,dup-mess-bug-020
+40,Found an insect in the steamed rice served at the main mess during dinner,english,mess_food,urgent,Mess,,,seed,dup-mess-bug-020
+41,Canteen ran out of milk and breakfast items before 9 AM again,english,mess_food,medium,Canteen,,,seed,dup-mess-canteen-021
+42,Canteen me subah 9 baje se pehle hi breakfast khatam ho jata hai roz,hinglish,mess_food,medium,Canteen,,,seed,dup-mess-canteen-021
+43,"mess ki plates dhang se nahi dhuli hoti, sabme tel laga rehta hai",hinglish,mess_food,high,Mess,,,seed,dup-mess-plates-022
+44,"मेस की थालियों और गिलास में बहुत चिकनाई है, ठीक से सफाई नहीं हो रही",hindi,mess_food,high,Mess,,,seed,dup-mess-plates-022
+45,"subah mess me doodh kharab tha, smell aa rahi thi pee nahi sakte",hinglish,mess_food,high,Mess,,,seed,dup-mess-milk-023
+46,Milk served at breakfast in the mess tasted sour and spoiled today,english,mess_food,high,Mess,,,seed,dup-mess-milk-023
+47,"हॉस्टल C दूसरे फ्लोर के कॉरिडोर में दो दिन से कचरा पड़ा है, झाड़ू नहीं लगा",hindi,cleanliness,low,Hostel C,2,,seed,dup-clean-c2-024
+48,"Hostel C 2nd floor corridor me kachra jama hai, 2 din se housekeeping nahi aayi",hinglish,cleanliness,low,Hostel C,2,,seed,dup-clean-c2-024
+49,Hostel D ground floor washroom se bahut gandi badboo aa rahi hai,hinglish,cleanliness,high,Hostel D,Ground,,seed,dup-clean-d0-025
+50,Ground floor washroom in Hostel D smells terrible and has not been mopped all week,english,cleanliness,high,Hostel D,Ground,,seed,dup-clean-d0-025
+51,Garbage bins outside the Auditorium entrance have been overflowing since yesterday,english,cleanliness,low,Auditorium,,,seed,dup-clean-aud-026
+52,Auditorium ke bahar dustbin poora bhar ke neeche kachra gir raha hai,hinglish,cleanliness,low,Auditorium,,,seed,dup-clean-aud-026
+53,"Hostel A 1st floor par macchar bahut ho gaye hain, fogging karwao",hinglish,cleanliness,medium,Hostel A,1,,seed,dup-clean-a1-027
+54,"हॉस्टल A पहले फ्लोर पर मच्छरों का बहुत आतंक है, सोना मुश्किल हो गया है",hindi,cleanliness,medium,Hostel A,1,,seed,dup-clean-a1-027
+55,"Hostel A room 302 ka cupboard lock toot gaya hai, samaan safe nahi",hinglish,hostel_room,medium,Hostel A,3,302,seed,dup-room-a302-028
+56,Cupboard door latch in Hostel A room 302 is broken and will not lock,english,hostel_room,medium,Hostel A,3,302,seed,dup-room-a302-028
+57,"Room 112 Hostel B ka window mesh phata hua hai, keede andar aate hain",hinglish,hostel_room,medium,Hostel B,1,112,seed,dup-room-b112-029
+58,"हॉस्टल B रूम 112 की खिड़की की जाली फट गई है, मच्छर अंदर घुसते हैं",hindi,hostel_room,medium,Hostel B,1,112,seed,dup-room-b112-029
+59,Study chair in Hostel C room 209 has a broken wheel and keeps tilting,english,hostel_room,low,Hostel C,2,209,seed,dup-room-c209-030
+60,Hostel C room 209 ki study chair ka ek pahiya nikal gaya hai,hinglish,hostel_room,low,Hostel C,2,209,seed,dup-room-c209-030
+61,"Hostel D room 404 ka main door latch jaam hai, andar se khulne me problem",hinglish,hostel_room,high,Hostel D,4,404,seed,dup-room-d404-031
+62,Door lock on Hostel D room 404 is stuck and hard to open from inside,english,hostel_room,high,Hostel D,4,404,seed,dup-room-d404-031
+63,My admit card has a spelling mistake in my name and exams start tomorrow,english,academics_admin,urgent,Admin Block,,,seed,dup-acad-adm-032
+64,"Admin Block me bola admit card correction ka par naam galat hai, kal exam hai",hinglish,academics_admin,urgent,Admin Block,,,seed,dup-acad-adm-032
+65,"रूम 204 अकादमिक ब्लॉक का प्रोजेक्टर काम नहीं कर रहा है, लेक्चर रुक गया",hindi,academics_admin,high,Academic Block,2,204,seed,dup-acad-proj204-033
+66,"Academic Block room 204 ka projector on nahi ho raha, HDMI no signal dikha raha",hinglish,academics_admin,high,Academic Block,2,204,seed,dup-acad-proj204-033
+67,"ERP attendance portal update nahi ho raha kal se, login error aa raha",hinglish,academics_admin,medium,Admin Block,,,seed,dup-acad-att-034
+68,Student attendance portal keeps throwing a 500 error whenever I open it,english,academics_admin,medium,Admin Block,,,seed,dup-acad-att-034
+69,"Library book return scanner at the front desk is broken, long queue forming",english,academics_admin,low,Library,,,seed,dup-acad-libdesk-035
+70,"Library issue counter pe barcode scanner kharab hai, books return nahi ho rahi",hinglish,academics_admin,low,Library,,,seed,dup-acad-libdesk-035
+71,"main gate ke paas street light band hai, raat ko bilkul andhera rehta hai",hinglish,safety_security,high,Main Gate,,,seed,dup-safe-gate-036
+72,"मेन गेट के बाहर की स्ट्रीट लाइट खराब है, रात में आने जाने में डर लगता है",hindi,safety_security,high,Main Gate,,,seed,dup-safe-gate-036
+73,"There is an uncovered manhole near the student parking lane, big safety risk",english,safety_security,urgent,Parking,,,seed,dup-safe-park-037
+74,"Parking area ke paas ek manhole khula pada hai, koi bike wala gir sakta hai",hinglish,safety_security,urgent,Parking,,,seed,dup-safe-park-037
+75,Hostel B ke piche boundary wall ke paas outsiders raat ko ghus rahe hain,hinglish,safety_security,urgent,Hostel B,,,seed,dup-safe-bback-038
+76,Saw unauthorized outsiders climbing near the back wall behind Hostel B last night,english,safety_security,urgent,Hostel B,,,seed,dup-safe-bback-038
+77,"स्पोर्ट्स कॉम्प्लेक्स जिम में ट्रेडमिल एक हफ्ते से खराब है, ठीक करवा दो",hindi,other,low,Sports Complex,,,seed,dup-other-gym-039
+78,"Sports Complex gym wali treadmill band padi hai, error code dikha rahi",hinglish,other,low,Sports Complex,,,seed,dup-other-gym-039
+79,subah ki campus shuttle bus main gate se 20 minute late chalti hai roz,hinglish,other,medium,Main Gate,,,seed,dup-other-shuttle-040
+80,Morning shuttle bus from Main Gate has been running 20 minutes late all week,english,other,medium,Main Gate,,,seed,dup-other-shuttle-040
+81,"Hostel D ke first floor par paani nahi aa raha, kal raat se poora floor pareshan hai",hinglish,water_plumbing,urgent,Hostel D,1,,seed,
+82,"Hostel C 3rd floor washroom me tap broken hai, paani waste ho raha hai jaldi plumber bhejo",hinglish,water_plumbing,high,Hostel C,3,,seed,
+83,Water cooler on Hostel A fourth floor is giving warm and muddy water today,english,water_plumbing,medium,Hostel A,4,,seed,
+84,"Hostel B 2nd floor washroom ki naali jaam hai, paani bahar corridor me bhar gaya",hinglish,water_plumbing,high,Hostel B,2,,seed,
+85,Flush button in the Library first floor washroom is jammed since morning,english,water_plumbing,medium,Library,1,,seed,
+86,"हॉस्टल A तीसरे फ्लोर का गीजर सुबह से बंद है, बिल्कुल ठंडा पानी आ रहा है",hindi,water_plumbing,high,Hostel A,3,,seed,
+87,"Hostel D 3rd floor par poori light chali gayi hai, 3 ghante se bijli nahi hai",hinglish,electricity,urgent,Hostel D,3,,seed,
+88,"Room 105 Hostel A ka ceiling fan band ho gaya hai, bahut garmi lag rahi",hinglish,electricity,medium,Hostel A,1,105,seed,
+89,Power socket in Lab 2 back row is sparking whenever laptops are plugged in,english,electricity,urgent,Lab 2,2,Lab 2,seed,
+90,Hostel B fourth floor corridor ki saari tubelights band padi hain,hinglish,electricity,high,Hostel B,4,,seed,
+91,"Academic Block 109 ka AC baar baar MCB gira raha hai, class me garmi hai",hinglish,electricity,high,Academic Block,1,109,seed,
+92,Elevator on Hostel A second floor stopped responding and doors are jammed,english,electricity,high,Hostel A,2,,seed,
+93,"wifi ni chal rha Hostel B 3rd floor me, kal exam hai aur notes download nahi ho rahe",hinglish,internet_wifi,urgent,Hostel B,3,,seed,
+94,"Hostel A 4th floor par router red light dikha raha hai, subah se net band",hinglish,internet_wifi,high,Hostel A,4,,seed,
+95,LAN port in Hostel D room 218 shows cable unplugged even after trying two cables,english,internet_wifi,medium,Hostel D,2,218,seed,
+96,"Lab 1 me poora network down hai, coding assessment submit nahi ho raha",hinglish,internet_wifi,urgent,Lab 1,1,Lab 1,seed,
+97,Hostel C first floor pe wifi login portal baar baar logout kar raha hai,hinglish,internet_wifi,medium,Hostel C,1,,seed,
+98,"अकादमिक ब्लॉक तीसरे फ्लोर पर वाईफाई की स्पीड बहुत धीमी है, पेज नहीं खुल रहा",hindi,internet_wifi,medium,Academic Block,3,,seed,
+99,canteen me aaj samosa bilkul thanda tha aur chutney kharab lag rahi thi,hinglish,mess_food,medium,Canteen,,,seed,
+100,Found an insect in the fried rice served at the Canteen during afternoon break,english,mess_food,urgent,Canteen,,,seed,
+101,Mess me subah 9 baje se pehle hi poha aur doodh khatam ho jata hai roz,hinglish,mess_food,medium,Mess,,,seed,
+102,"canteen ki plates dhang se nahi dhuli hoti, unme purana tel laga rehta hai",hinglish,mess_food,high,Canteen,,,seed,
+103,"Hostel D night mess me chai ka doodh fata hua tha, smell aa rahi thi",hinglish,mess_food,high,Hostel D,Ground,,seed,
+104,"Hostel B 4th floor corridor me kachra jama hai, 2 din se housekeeping nahi aayi",hinglish,cleanliness,low,Hostel B,4,,seed,
+105,Third floor washroom in Hostel C smells terrible and has not been mopped all week,english,cleanliness,high,Hostel C,3,,seed,
+106,Garbage bins outside the Main Gate have been overflowing since yesterday,english,cleanliness,low,Main Gate,,,seed,
+107,"Hostel D 2nd floor par macchar bahut ho gaye hain, fogging karwao",hinglish,cleanliness,medium,Hostel D,2,,seed,
+108,"Hostel C room 118 ka cupboard lock toot gaya hai, samaan safe nahi",hinglish,hostel_room,medium,Hostel C,1,118,seed,
+109,"Room 401 Hostel A ka window mesh phata hua hai, keede andar aate hain",hinglish,hostel_room,medium,Hostel A,4,401,seed,
+110,Study chair in Hostel B room 316 has a broken wheel and keeps tilting,english,hostel_room,low,Hostel B,3,316,seed,
+111,"Hostel A room 207 ka main door latch jaam hai, andar se khulne me problem",hinglish,hostel_room,high,Hostel A,2,207,seed,
+112,"Exam hall 101 seating sheet has the wrong roll number printed, exam starts in an hour",english,academics_admin,urgent,Academic Block,1,101,seed,
+113,"Academic Block room 104 ka projector on nahi ho raha, HDMI no signal dikha raha",hinglish,academics_admin,high,Academic Block,1,104,seed,
+114,Library digital journal portal keeps throwing a 500 error whenever I open it,english,academics_admin,medium,Library,,,seed,
+115,"Admin Block fee counter pe receipt printer kharab hai, copy nahi mil rahi",hinglish,academics_admin,low,Admin Block,,,seed,
+116,"parking ke paas street light band hai, raat ko bilkul andhera rehta hai",hinglish,safety_security,high,Parking,,,seed,
+117,"There is an uncovered manhole near the Sports Complex footpath, big safety risk",english,safety_security,urgent,Sports Complex,,,seed,
+118,Hostel C ke piche boundary wall ke paas outsiders raat ko ghus rahe hain,hinglish,safety_security,urgent,Hostel C,,,seed,
+119,Hostel A ground floor laundry room ki washing machine ek hafte se kharab hai,hinglish,other,low,Hostel A,Ground,,seed,
+120,Auditorium ke bahar se shaam wali shuttle bus 20 minute late chalti hai roz,hinglish,other,medium,Auditorium,,,seed,
+121,"Room 104 ke bathroom ka tap thoda leak ho raha hai, raat bhar tip tip aawaz aati hai",hinglish,water_plumbing,low,Hostel A,1,104,seed,
+122,"Hostel B 4th floor washbasin ka pipe dheela hai, neeche paani gir raha",hinglish,water_plumbing,medium,Hostel B,4,,seed,
+123,"हॉस्टल C के दूसरे फ्लोर पर नहाने के पानी का प्रेशर बहुत कम है, बाल्टी भी नहीं भरती",hindi,water_plumbing,high,Hostel C,2,,seed,
+124,"poore hostel wing me subah se ek boond paani nahi aa raha, naha bhi nahi paaye",hinglish,water_plumbing,urgent,,,,seed,
+125,Handwash taps outside the Mess dining hall are running without stoppers,english,water_plumbing,medium,Mess,,,seed,
+126,"Hostel D third floor commode overflow kar raha hai, emergency repair chahiye",hinglish,water_plumbing,high,Hostel D,3,,seed,
+127,Drinking water fountain near Academic Block ground floor stairs has weak pressure,english,water_plumbing,low,Academic Block,Ground,,seed,
+128,Hostel B room 311 ke attached toilet me jet spray toot gaya hai,hinglish,water_plumbing,medium,Hostel B,3,311,seed,
+129,"हॉस्टल A ग्राउंड फ्लोर पर पानी की टंकी ओवरफ्लो हो रही है सुबह से, पूरा आंगन भीग गया",hindi,water_plumbing,high,Hostel A,Ground,,seed,
+130,"paani peene ke cooler se ajeeb smell aa rahi hai, filter kab se change nahi hua",hinglish,water_plumbing,medium,,,,seed,
+131,Shower knob in the Sports Complex changing room is loose and hard to turn,english,water_plumbing,low,Sports Complex,,,seed,
+132,"Great job maintenance, Hostel C 4th floor washroom me swimming pool ban gaya pipe tootne se",hinglish,water_plumbing,high,Hostel C,4,,seed,
+133,Bathroom sink in Hostel D room 205 drains extremely slowly after washing,english,water_plumbing,medium,Hostel D,2,205,seed,
+134,"मेस के पीने के पानी में पीलापन और कीचड़ आ रहा है, बच्चे बीमार पड़ सकते हैं",hindi,water_plumbing,urgent,Mess,,,seed,
+135,"Hostel A 3rd floor urinal me sensor kaam nahi karta, manually dalna padta hai",hinglish,water_plumbing,low,Hostel A,3,,seed,
+136,Library ke water dispenser me thanda paani khatam hai aur normal wala bhi slow,hinglish,water_plumbing,medium,Library,,,seed,
+137,Main overhead pipe near Hostel B entrance is spraying water onto the walkway,english,water_plumbing,high,Hostel B,Ground,,seed,
+138,"Room 109 ki deewar me bathroom side se seepage aa rahi hai, paint jhad raha",hinglish,water_plumbing,medium,Hostel C,1,109,seed,
+139,Hostel D 2nd floor par shaam se paani band hai aur kal subah college bhi hai,hinglish,water_plumbing,urgent,Hostel D,2,,seed,
+140,Outdoor tap beside the Canteen keeps dripping continuously throughout the day,english,water_plumbing,low,Canteen,,,seed,
+141,"Room 306 ki study lamp tube flicker kar rahi hai, padhte waqt aakhon me lagti hai",hinglish,electricity,low,Hostel A,3,306,seed,
+142,Two charging sockets beside the bed in Hostel B room 115 have no power,english,electricity,medium,Hostel B,1,115,seed,
+143,"Hostel C 2nd floor ke voltage bahut fluctuate ho raha hai, chargers kharab ho rahe",hinglish,electricity,high,Hostel C,2,,seed,
+144,हॉस्टल D रूम 308 के स्विच बोर्ड से जलने की बदबू आ रही है और धुआं निकला था,hindi,electricity,urgent,Hostel D,3,308,seed,
+145,Academic Block 210 me peeche wale 2 fans nahi chal rahe hain,hinglish,electricity,medium,Academic Block,2,210,seed,
+146,One reading desk LED strip near the Library window section stays off,english,electricity,low,Library,1,,seed,
+147,"Mess me dining side ke 4 fans band hain aur AC bhi down hai, bahut garmi",hinglish,electricity,high,Mess,,,seed,
+148,"exam week me poore hostel ka backup generator bhi band ho gaya, light kab aayegi",hinglish,electricity,urgent,,,,seed,
+149,"हॉस्टल A रूम 412 का बल्ब फ्यूज हो गया है, नया लगवा दीजिए",hindi,electricity,medium,Hostel A,4,412,seed,
+150,Five desktop systems in Lab 1 left aisle lose power intermittently during runs,english,electricity,high,Lab 1,1,Lab 1,seed,
+151,Auditorium stage left spotlight ka switch loose hai kabhi chalti kabhi nahi,hinglish,electricity,low,Auditorium,,,seed,
+152,"Room 301 me fan ki speed regulator kharab hai, sirf full speed pe ghoomta hai",hinglish,electricity,medium,Hostel B,3,301,seed,
+153,Frequent power tripping in Hostel C ground floor wing every time someone uses a kettle,english,electricity,high,Hostel C,Ground,,seed,
+154,Canteen ka exhaust fan band hone ki wajah se poora dhuaan andar bhar jata hai,hinglish,electricity,medium,Canteen,,,seed,
+155,हॉस्टल D के पहले फ्लोर की सीढ़ियों वाली एक छोटी लाइट बंद है,hindi,electricity,low,Hostel D,1,,seed,
+156,Exposed live wire hanging out of a broken switchbox in Academic Block room 305,english,electricity,urgent,Academic Block,3,305,seed,
+157,Room 219 me fan bhi nahi chal rha aur table ke paas kachra bhi pada hua hai,hinglish,electricity,medium,Hostel A,2,219,seed,
+158,Badminton court ki aadhi floodlights band hain shaam 6 baje ke baad khel nahi sakte,hinglish,electricity,high,Sports Complex,,,seed,
+159,Water cooler power switch on Hostel B fourth floor keeps tripping off,english,electricity,medium,Hostel B,4,,seed,
+160,Admin Block waiting area me wall clock aur side LED light band hai,hinglish,electricity,low,Admin Block,,,seed,
+161,"wifi bht slow chal rha h subah se, zoom lecture bar bar freeze ho rha",hinglish,internet_wifi,medium,,,,seed,
+162,Hostel A first floor Wi-Fi keeps dropping packets and disconnecting every ten minutes,english,internet_wifi,high,Hostel A,1,,seed,
+163,"Shukriya wifi team, 2 kbps ki superfast speed mil rahi hai exam ke ek din pehle Hostel B 4th floor pe",hinglish,internet_wifi,urgent,Hostel B,4,,seed,
+164,"Canteen side me wifi signal sirf ek bar aata hai, UPI payment fail ho jati hai",hinglish,internet_wifi,low,Canteen,,,seed,
+165,"हॉस्टल C रूम 314 में वाईफाई बिल्कुल नहीं पकड़ता, कॉरिडोर में आना पड़ता है",hindi,internet_wifi,medium,Hostel C,3,314,seed,
+166,"No Wi-Fi coverage inside Academic Block room 208, students cannot open quizzes",english,internet_wifi,high,Academic Block,2,208,seed,
+167,Hostel D 3rd floor wifi me GitHub aur npm blocks ya DNS issue aa raha hai,hinglish,internet_wifi,medium,Hostel D,3,,seed,
+168,Guest Wi-Fi SSID in the Auditorium never loads the login page,english,internet_wifi,low,Auditorium,,,seed,
+169,Room 203 Hostel A me ethernet cable tight lagayi hai fir bhi orange light nahi jal rahi,hinglish,internet_wifi,high,Hostel A,2,203,seed,
+170,Room 311 me online placement test chal raha tha aur wifi suddenly udd gaya,hinglish,internet_wifi,urgent,Academic Block,3,311,seed,
+171,कैंपस वाईफाई पर पासवर्ड रिसेट के बाद से मेरा अकाउंट लॉगिन नहीं हो रहा,hindi,internet_wifi,medium,,,,seed,
+172,Sports Complex ke bahar bench area pe signal bilkul weak rehta hai,hinglish,internet_wifi,low,Sports Complex,,,seed,
+173,Router mounted above Hostel B first floor staircase is physically hanging by its cable,english,internet_wifi,high,Hostel B,1,,seed,
+174,Lab 2 ke systems me proxy timeout aa raha hai packages install nahi ho rahe,hinglish,internet_wifi,medium,Lab 2,2,Lab 2,seed,
+175,Wi-Fi speed dips noticeably every night after 11 PM on Hostel C second floor,english,internet_wifi,low,Hostel C,2,,seed,
+176,Hostel D ground floor par subah se SSID hi show nahi ho rahi list me,hinglish,internet_wifi,high,Hostel D,Ground,,seed,
+177,लाइब्रेरी के दूसरे फ्लोर पर वाईफाई कनेक्ट होता है पर नो इंटरनेट लिखता है,hindi,internet_wifi,medium,Library,2,,seed,
+178,Wi-Fi near Admin Block courtyard disconnects whenever moving between wings,english,internet_wifi,low,Admin Block,,,seed,
+179,bhai net band hai poore campus me kya? lecture submission due hai aaj raat,hinglish,internet_wifi,high,,,,seed,
+180,Hostel A 407 me raat ko ping 400ms se upar ja raha hai call lagna impossible,hinglish,internet_wifi,medium,Hostel A,4,407,seed,
+181,Wah bhai mess me itna garam khana mila ki laga fridge se seedha serve kiya,hinglish,mess_food,medium,Mess,,,seed,
+182,"आज रात की सब्जी में बहुत ज्यादा नमक था, कोई भी बच्चा खा नहीं पाया",hindi,mess_food,high,Mess,,,seed,
+183,Salad bowl was missing cucumber and lemon during lunch service today,english,mess_food,low,Mess,,,seed,
+184,mess me aaj ka paneer khane ke baad mere wing ke 4 doston ko food poisoning jaisa lag raha,hinglish,mess_food,urgent,Mess,,,seed,
+185,Canteen wale cold coffee me paani jyada dal rahe hain aur price badha diya,hinglish,mess_food,medium,Canteen,,,seed,
+186,Menu board pe chole bhature likha tha par mess me dal chawal hi bana diya bina bataye,hinglish,mess_food,low,Mess,,,seed,
+187,Kitchen staff in the Mess were serving chapatis bare-handed without gloves or caps,english,mess_food,high,Mess,,,seed,
+188,"मेस में सुबह का नाश्ता रोज 15 मिनट लेट खुलता है, क्लास के लिए लेट हो जाते हैं",hindi,mess_food,medium,Mess,,,seed,
+189,Canteen seating area rarely has tissues or paper napkins left on the counter,english,mess_food,low,Canteen,,,seed,
+190,Mess ke chawal me chhote patthar mil rahe hain pichle teen din se,hinglish,mess_food,high,Mess,,,seed,
+191,"Jain food counter par time se khana refill nahi hota, hamesha thanda milta",hinglish,mess_food,medium,Mess,,,seed,
+192,कैंटीन में पैकेट वाला सैंडविच एक्सपायर डेट के बाद भी बेचा जा रहा है,hindi,mess_food,urgent,Canteen,,,seed,
+193,Dessert quantity on Sunday dinner is always finished in the first twenty minutes,english,mess_food,low,Mess,,,seed,
+194,mess ke sambar me sirf paani hai daal ya sabzi bilkul dikhti hi nahi,hinglish,mess_food,medium,Mess,,,seed,
+195,A small piece of plastic wrapper was found inside the mixed veg curry in the Mess,english,mess_food,high,Mess,,,seed,
+196,Canteen me MRP se 5 rupay extra maang rahe hain cold drink ke cooling charge bolke,hinglish,mess_food,low,Canteen,,,seed,
+197,"aaj khana bilkul jala hua tha aur smell aa rahi thi, wastage hi hua sab",hinglish,mess_food,medium,,,,seed,
+198,"मेस में पीने के पानी का जग बहुत गंदा है, अंदर काई जैसी जम गई है",hindi,mess_food,high,Mess,,,seed,
+199,Dining table par ketchup aur pickle jars khali pade rehte hain dinner tak,hinglish,mess_food,low,Mess,,,seed,
+200,Tea cups at the Canteen are sometimes chipped around the rim and unsafe to drink from,english,mess_food,medium,Canteen,,,seed,
+201,"Hostel A 2nd floor stairs par dhool jami hui hai, mopping nahi hui 3 din se",hinglish,cleanliness,low,Hostel A,2,,seed,
+202,हॉस्टल B के पहले फ्लोर वॉशरूम में साबुन डिस्पेंसर खाली है एक हफ्ते से,hindi,cleanliness,medium,Hostel B,1,,seed,
+203,Hostel C mess side dustbin ke paas chuhe ghoom rahe hain raat ko,hinglish,cleanliness,high,Hostel C,Ground,,seed,
+204,Dust and cobwebs have gathered behind the bookshelf rows in the Library,english,cleanliness,low,Library,,,seed,
+205,Academic Block 3rd floor corridor me coffee giri thi kal se saaf nahi hui,hinglish,cleanliness,medium,Academic Block,3,,seed,
+206,हॉस्टल D तीसरे फ्लोर के बाथरूम में इतनी गंदगी है कि अंदर जाना मुश्किल है,hindi,cleanliness,high,Hostel D,3,,seed,
+207,Canteen ke bahar tables pe wrappers pade rehte hain koi staff saaf nahi karta,hinglish,cleanliness,low,Canteen,,,seed,
+208,Pigeon droppings have piled up along Hostel A fourth floor balcony railing,english,cleanliness,medium,Hostel A,4,,seed,
+209,Mess ke peeche open garbage dump se bahut ganda odour andar dining hall me aa raha,hinglish,cleanliness,high,Mess,,,seed,
+210,"safai wale bhaiya subah jaldi nahi aate, corridor me pura din kagaz pade rehte",hinglish,cleanliness,low,,,,seed,
+211,Hostel B room 318 ke paas cockroach dikh rahe hain pest control ki zarurat hai,hinglish,cleanliness,medium,Hostel B,3,318,seed,
+212,Locker room floor in the Sports Complex is muddy after evening football practice,english,cleanliness,low,Sports Complex,,,seed,
+213,अकादमिक ब्लॉक ग्राउंड फ्लोर वॉशरूम में टिश्यू पेपर और हैंडवॉश खत्म है,hindi,cleanliness,medium,Academic Block,Ground,,seed,
+214,Parking corner me sukhe patte aur plastic bottles ka dher laga hua hai,hinglish,cleanliness,low,Parking,,,seed,
+215,Vomit left near Hostel C first floor staircase since last night has not been cleaned,english,cleanliness,high,Hostel C,1,,seed,
+216,Auditorium seats me purane chips aur wrappers fase hue hain event ke baad se,hinglish,cleanliness,medium,Auditorium,,,seed,
+217,एडमिन ब्लॉक के बाहर वाले गमलों के पास बहुत कचरा पड़ा रहता है,hindi,cleanliness,low,Admin Block,,,seed,
+218,Hostel D 4th floor washroom mirror pe poori kaai aur daag lage hain,hinglish,cleanliness,medium,Hostel D,4,,seed,
+219,Keyboards and desks in Lab 1 are visibly dusty and need wiping,english,cleanliness,low,Lab 1,1,Lab 1,seed,
+220,"washroom bilkul ganda pada hai, 2 din se safai wala aaya hi nahi",hinglish,cleanliness,high,,,,seed,
+221,"Hostel A room 110 ki bed ki ply crack ho gayi hai, sone me toot sakti hai",hinglish,hostel_room,medium,Hostel A,1,110,seed,
+222,Curtain rod fell off the wall bracket in Hostel B room 206,english,hostel_room,low,Hostel B,2,206,seed,
+223,"हॉस्टल C रूम 303 की स्टडी टेबल बहुत हिलती है, लिखना मुश्किल होता है",hindi,hostel_room,medium,Hostel C,3,303,seed,
+224,"Room 114 Hostel D ki balcony door ki kundi toot gayi, bahar se koi bhi khol sakta",hinglish,hostel_room,high,Hostel D,1,114,seed,
+225,Room 211 ke bathroom mirror ke upar wala shelf loose ho gaya hai,hinglish,hostel_room,low,Hostel A,2,211,seed,
+226,Mattress provided in Hostel B room 408 is completely torn and sagging,english,hostel_room,medium,Hostel B,4,408,seed,
+227,Hostel C room 102 me wall clock lagane wala hook aur towel hanger toot gaya,hinglish,hostel_room,low,Hostel C,1,102,seed,
+228,हॉस्टल D रूम 312 की अलमारी का दरवाजा नीचे से टूट कर लटक रहा है,hindi,hostel_room,medium,Hostel D,3,312,seed,
+229,Window glass pane is cracked right across in Hostel A room 319 and vibrates loudly,english,hostel_room,high,Hostel A,3,319,seed,
+230,room ka wardrobe drawer phas gaya hai aur aasani se bahar nahi nikalta,hinglish,hostel_room,low,,,,seed,
+231,Hostel B room 107 ke darwaze me hinge aawaz karta hai aur poora band nahi hota,hinglish,hostel_room,medium,Hostel B,1,107,seed,
+232,Bookshelf partition in Hostel C room 415 is missing two support screws,english,hostel_room,low,Hostel C,4,415,seed,
+233,"Room 202 ki chair ka backrest screw nikal gaya hai, peeche girne ka dar",hinglish,hostel_room,medium,Hostel D,2,202,seed,
+234,"हॉस्टल A रूम 405 की खिड़की की कुंडी थोड़ी टेढ़ी हो गई है, मुश्किल से लगती है",hindi,hostel_room,low,Hostel A,4,405,seed,
+235,Hostel B room 307 ceiling se plaster ka chhota tukda gir gaya bed ke paas,hinglish,hostel_room,high,Hostel B,3,307,seed,
+236,Study lamp table top in Hostel C room 216 has peeled laminate and sharp edges,english,hostel_room,medium,Hostel C,2,216,seed,
+237,Hostel D room 411 ke paas shoes rack wala hinge toot gaya hai,hinglish,hostel_room,low,Hostel D,4,411,seed,
+238,bed ka side guard rail loose ho gaya hai aur baithne par hilta hai,hinglish,hostel_room,medium,,,,seed,
+239,Small hole in the fly screen of Hostel A room 117 window needs patching,english,hostel_room,low,Hostel A,1,117,seed,
+240,"हॉस्टल B रूम 220 का दरवाजा बहुत भारी हो गया है, जमीन पर रगड़ कर चलता है",hindi,hostel_room,medium,Hostel B,2,220,seed,
+241,kal subah exam hai aur portal pe hall ticket download link 404 de raha hai,hinglish,academics_admin,urgent,Admin Block,,,seed,
+242,Bonafide certificate request submitted ten days ago is still marked pending,english,academics_admin,medium,Admin Block,,,seed,
+243,Attendance portal me meri DBMS class ki 3 lectures absent mark ho gayi jabki present tha,hinglish,academics_admin,high,Academic Block,1,106,seed,
+244,"लाइब्रेरी में एल्गोरिदम की नई एडिशन वाली किताबें नहीं हैं, मंगवा दीजिए",hindi,academics_admin,low,Library,,,seed,
+245,Academic Block room 212 ka mic baar baar cut hota hai lecture sunai nahi deta,hinglish,academics_admin,medium,Academic Block,2,212,seed,
+246,Scholarship renewal form deadline is Friday and admin verification has not moved,english,academics_admin,high,Admin Block,,,seed,
+247,"Room 301 ka whiteboard dhang se clean nahi hota, purane marker ke daag hain",hinglish,academics_admin,low,Academic Block,3,301,seed,
+248,"ID card kho gaya tha, duplicate apply kiye 2 hafte ho gaye koi update nahi",hinglish,academics_admin,medium,,,,seed,
+249,"क्लास रूम 201 का स्मार्ट बोर्ड टच काम नहीं कर रहा है, पढ़ाना रुक गया",hindi,academics_admin,high,Academic Block,2,201,seed,
+250,Notice board outside the Admin Block still displays last semester's timetable,english,academics_admin,low,Admin Block,,,seed,
+251,Semester fee receipt download karte hi blank PDF open ho rahi hai,hinglish,academics_admin,medium,Admin Block,,,seed,
+252,Two core subject exams were accidentally scheduled in the same time slot on Friday,english,academics_admin,urgent,,,,seed,
+253,Library me late return fine galat calculate ho raha hai holiday din bhi jod diya,hinglish,academics_admin,low,Library,,,seed,
+254,"मेडिकल लीव एप्लिकेशन जमा की थी, अभी तक अप्रूव नहीं हुई पोर्टल पर",hindi,academics_admin,medium,Admin Block,,,seed,
+255,Lab 2 me practical ke liye required compiler license expire ho chuka hai,hinglish,academics_admin,high,Lab 2,2,Lab 2,seed,
+256,Room 102 marker tray is empty and no duster is available before morning lectures,english,academics_admin,low,Academic Block,1,102,seed,
+257,Hostel leave gatepass approval ke liye warden signature 3 din se pending hai,hinglish,academics_admin,medium,Admin Block,,,seed,
+258,timetable PDF me Wednesday wali lab ka room number mention nahi kiya hai,hinglish,academics_admin,low,,,,seed,
+259,Internal marks column on the student portal shows zero for my submitted assignment,english,academics_admin,high,Admin Block,,,seed,
+260,लाइब्रेरी रीडिंग रूम की बुकिंग वेबसाइट पर बार बार एरर आ रहा है,hindi,academics_admin,medium,Library,,,seed,
+261,Main Gate ke guard raat ko so rahe the aur bina entry kisi ko andar aane diya,hinglish,safety_security,urgent,Main Gate,,,seed,
+262,CCTV camera covering Hostel A staircase entrance appears disconnected and blinking off,english,safety_security,high,Hostel A,,,seed,
+263,"स्पोर्ट्स कॉम्प्लेक्स के पास 4 आवारा कुत्ते बहुत आक्रामक हो रहे हैं, रात में काटने दौड़े",hindi,safety_security,urgent,Sports Complex,,,seed,
+264,Hostel C 2nd floor emergency fire extinguisher ki date expire ho chuki hai,hinglish,safety_security,high,Hostel C,2,,seed,
+265,Helmet was stolen from a parked bike near the Parking shed yesterday afternoon,english,safety_security,medium,Parking,,,seed,
+266,"Academic Block 3rd floor corridor ki railing ka welding toot gaya hai, hila rahi hai",hinglish,safety_security,high,Academic Block,3,,seed,
+267,Hostel D ke bahar raat ko kuch seniors juniors ko rok kar ragging jaisa kar rahe the,hinglish,safety_security,urgent,Hostel D,,,seed,
+268,"ऑडिटोरियम के पीछे वाली गली की स्ट्रीट लाइट बंद है, शाम को बिल्कुल अंधेरा",hindi,safety_security,high,Auditorium,,,seed,
+269,Visitor register at Hostel B reception desk is never checked during evening hours,english,safety_security,medium,Hostel B,Ground,,seed,
+270,"Lab 1 ke bahar fire exit door andar se lock rakha hai, emergency me bhaag nahi payenge",hinglish,safety_security,urgent,Lab 1,1,Lab 1,seed,
+271,Fast-moving delivery bikes enter through the Main Gate pedestrian lane without slowing down,english,safety_security,high,Main Gate,,,seed,
+272,"Hostel A entry gate ka biometric scanner kaam nahi karta, sab seedhe aa jate hain",hinglish,safety_security,medium,Hostel A,Ground,,seed,
+273,"raat ko hostel corridor me ek anjaan aadmi ghoom raha tha, security alert bhejo",hinglish,safety_security,urgent,,,,seed,
+274,कैंटीन के पीछे गैस सिलेंडर खुले में पड़े हैं बिना किसी सुरक्षा जाली के,hindi,safety_security,high,Canteen,,,seed,
+275,Motion-sensor light outside Hostel C side gate stopped working last week,english,safety_security,medium,Hostel C,,,seed,
+276,"Ground floor lobby ka glass door frame se toot gaya hai, kabhi bhi gir sakta",hinglish,safety_security,high,Academic Block,Ground,,seed,
+277,Speed breaker near the Parking exit lacks yellow warning paint and is hard to spot,english,safety_security,low,Parking,,,seed,
+278,Hostel D first floor balcony me CCTV angle neeche ki taraf ghoom gaya hai,hinglish,safety_security,high,Hostel D,1,,seed,
+279,कैंपस में रात 10 बजे के बाद सिक्योरिटी राउंड नहीं दिखता मुख्य रास्ते पर,hindi,safety_security,medium,,,,seed,
+280,Strong smell of burning rubber near the Hostel B second floor staircase landing,english,safety_security,urgent,Hostel B,2,,seed,
+281,Sports Complex me cricket bat aur table tennis racket sab toote hue hain,hinglish,other,low,Sports Complex,,,seed,
+282,Students are double-parking bikes outside the Parking shed blocking everyone inside,english,other,medium,Parking,,,seed,
+283,Laundry bhaiya do din se kapde press karke wapas nahi de rahe,hinglish,other,low,Hostel A,Ground,,seed,
+284,"मेडिकल रूम में शाम को कोई डॉक्टर या नर्स नहीं था, बुखार की दवा भी खत्म थी",hindi,other,medium,Medical Room,,,seed,
+285,"Parcel delivery desk main gate par sirf 2 ghante khulta hai, package pick nahi ho pata",hinglish,other,low,Main Gate,,,seed,
+286,Wall clock inside the Auditorium has been showing the wrong time since last month,english,other,low,Auditorium,,,seed,
+287,Hostel B ground floor recreation room me carrom board aur TT table broken hai,hinglish,other,medium,Hostel B,Ground,,seed,
+288,Digital payment QR sticker outside the Canteen counter is faded and won't scan,english,other,low,Canteen,,,seed,
+289,"sham ki campus bus bahut overcrowd ho jati hai, ek extra shuttle lagao",hinglish,other,medium,,,,seed,
+290,लाइब्रेरी के बाहर बैग रखने वाले लॉकर की चाबियां खो गई हैं बहुत सारी,hindi,other,low,Library,,,seed,
+291,"Basketball court ka net phat gaya hai, replace karwa dijiye",hinglish,other,low,Sports Complex,,,seed,
+292,Vending machine in Hostel C lobby accepts UPI payments but fails to dispense snacks,english,other,medium,Hostel C,Ground,,seed,
+293,Lost and found box ke bare me koi sign board nahi laga Admin Block me,hinglish,other,low,Admin Block,,,seed,
+294,Hostel D ke bahar cycle stand ki shed me barish me paani tapakta hai,hinglish,other,low,Hostel D,Ground,,seed,
+295,First-aid kit inside the Medical Room lacks bandages and antiseptic solution,english,other,medium,Medical Room,,,seed,
+296,"अकादमिक ब्लॉक के पास बैठने वाली बेंचों पर बहुत धूप आती है, शेड लगवाएं",hindi,other,low,Academic Block,Ground,,seed,
+297,Parking gate ke paas lane markings bilkul mit gayi hain,hinglish,other,low,Parking,,,seed,
+298,"bhai campus me problem chal rahi hai, koi jaldi dekh lo",hinglish,other,medium,,,,seed,
+299,Courier parcels left at Hostel A reception desk get mixed up without shelf labels,english,other,low,Hostel A,Ground,,seed,
+300,"Main Gate ke paas ATM me 3 din se cash nahi hai, out of service likha hai",hinglish,other,low,Main Gate,,,seed,
