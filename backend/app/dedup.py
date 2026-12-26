@@ -58,8 +58,40 @@ def get_model(model_name: str | None = None):
     return _model
 
 
+_hashing_vectorizer = None
+
+
+def _embed_texts_tfidf(texts: list[str]) -> np.ndarray:
+    """Lightweight fallback embeddings for memory-constrained hosts.
+
+    The multilingual MiniLM ONNX weights (~470MB) OOM-kill 512MB free-tier
+    instances on load. HashingVectorizer char n-grams need no download and
+    a few MB of RAM. Dedup quality is lower (especially cross-script), but
+    the category + location-conflict guards still prevent false merges.
+    Enable with EMBEDDING_BACKEND=tfidf (used on Render free demo; local /
+    Oracle deployments keep MiniLM). Note: embedding dimension differs
+    from MiniLM, so do not mix backends against the same ticket database.
+    """
+    global _hashing_vectorizer
+    if _hashing_vectorizer is None:
+        from sklearn.feature_extraction.text import HashingVectorizer
+
+        _hashing_vectorizer = HashingVectorizer(
+            analyzer="char_wb",
+            ngram_range=(3, 5),
+            n_features=4096,
+            alternate_sign=False,
+            norm="l2",
+            lowercase=True,
+        )
+    matrix = _hashing_vectorizer.transform(texts)
+    return np.asarray(matrix.todense(), dtype=np.float32)
+
+
 def embed_texts(texts: list[str], model_name: str | None = None) -> np.ndarray:
     """Return L2-normalized float32 embeddings of shape (len(texts), dim)."""
+    if os.getenv("EMBEDDING_BACKEND", "").strip().lower() == "tfidf":
+        return _embed_texts_tfidf(texts)
     model = get_model(model_name=model_name)
     vectors = np.asarray(list(model.embed(texts)), dtype=np.float32)
     norms = np.linalg.norm(vectors, axis=1, keepdims=True)
